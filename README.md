@@ -1,1 +1,0 @@
-# symka-ili-bagazh

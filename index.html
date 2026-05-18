@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Как отправить сумку или багаж в другой город без переплат за перевес</title>
+    <meta name="description" content="Избегаем доплат за лишние килограммы в аэропорту. Способы отправки багажа, подготовка вещей, экономия на перевозке и преимущества логистических сервисов.">
+    <style>
+    /* ===== БАЗОВЫЕ СТИЛИ ===== */
+    body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-color: #f8fafc;
+        color: #1e293b;
+        line-height: 1.6;
+        padding: 40px 20px;
+        margin: 0;
+    }
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 50px;
+        border-radius: 24px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.02);
+    }
+    
+    /* Hero-секция */
+    .hero-section {
+        background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+        border-radius: 24px;
+        padding: 60px 40px;
+        margin-bottom: 40px;
+        text-align: center;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        color: white;
+    }
+    .hero-section h1 {
+        color: #ffffff !important;
+        font-size: 2.8rem;
+        margin: 0;
+        border: none !important;
+    }
+    .hero-subtitle {
+        color: #94a3b8;
+        font-size: 1.1rem;
+        margin-top: 15px;
+    }
+    
+    /* Вводный экспертный блок */
+    .intro-expert-block {
+        background-color: #f8fafc;
+        border-left: 4px solid #3b82f6;
+        padding: 35px;
+        margin: 40px 0;
+        border-radius: 0 20px 20px 0;
+        position: relative;
+    }
+    .intro-expert-block::before {
+        content: "✈️";
+        position: absolute;
+        top: -15px;
+        left: -15px;
+        background: white;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        font-size: 1.2rem;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .intro-expert-block p {
+        font-size: 1.15rem;
+        color: #334155;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+    .intro-expert-block p:last-child {
+        margin-bottom: 0;
+        font-weight: 600;
+        color: #1e293b;
+    }
+    
+    /* Разделители категорий */
+    .category-divider {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin: 60px 0 30px;
+        padding: 15px 25px;
+        background: #f1f5f9;
+        border-radius: 12px;
+        border-left: 5px solid #3b82f6;
+    }
+    .category-divider h2 {
+        margin: 0;
+        font-size: 1.6rem;
+        color: #1e293b;
+        border: none !important;
+    }
+    
+    /* Карточки контента */
+    .content-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 18px;
+        padding: 30px;
+        margin-bottom: 25px;
+        transition: all 0.3s ease;
+    }
+    .content-card:hover {
+        border-color: #3b82f6;
+        box-shadow: 0 10px 25px rgba(59, 130, 246, 0.08);
+    }
+    .content-card h2 {
+        color: #1e293b;
+        font-size: 1.4rem;
+        margin-top: 0;
+        margin-bottom: 15px;
+    }
+    .content-card p {
+        color: #475569;
+        font-size: 1.05rem;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+    .content-card p:last-child {
+        margin-bottom: 0;
+    }
+    .content-card a {
+        color: #3b82f6;
+        text-decoration: none;
+        font-weight: 600;
+    }
+    
+    /* Блок с критериями (карточки с иконками) */
+    .criteria-card {
+        background-color: #ffffff;
+        border-radius: 20px;
+        padding: 30px;
+        margin-bottom: 25px;
+        border: 1px solid #e2e8f0;
+        display: flex;
+        gap: 25px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+    .criteria-card:hover {
+        transform: scale(1.01);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+    }
+    .criteria-card::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 6px;
+    }
+    .card-blue::before { background: #3b82f6; }
+    .card-red::before { background: #ef4444; }
+    .card-green::before { background: #10b981; }
+    .card-orange::before { background: #f59e0b; }
+    .card-purple::before { background: #8b5cf6; }
+    
+    .card-icon {
+        font-size: 2.5rem;
+        min-width: 60px;
+        height: 60px;
+        background: #f1f5f9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 15px;
+    }
+    .card-content h2 {
+        margin: 0 0 12px 0;
+        font-size: 1.4rem;
+        color: #0f172a;
+    }
+    .card-content p {
+        margin: 0 0 15px 0;
+        color: #475569;
+        font-size: 1.05rem;
+    }
+    .card-content p:last-child { margin-bottom: 0; }
+    
+    /* Адаптив */
+    @media (max-width: 768px) {
+        body { padding: 16px 12px; }
+        .container { padding: 20px 16px; border-radius: 20px; }
+        .hero-section { padding: 32px 20px; margin-bottom: 28px; }
+        .hero-section h1 { font-size: 1.9rem; line-height: 1.3; }
+        .hero-subtitle { font-size: 1rem; }
+        .intro-expert-block { padding: 24px 18px; margin: 28px 0; }
+        .intro-expert-block p { font-size: 1rem; }
+        .content-card { padding: 20px 18px; margin-bottom: 20px; }
+        .content-card h2 { font-size: 1.3rem; }
+        .category-divider { margin: 40px 0 20px; padding: 12px 18px; }
+        .category-divider h2 { font-size: 1.3rem; }
+        .criteria-card { flex-direction: column; gap: 12px; padding: 22px 18px; }
+        .card-icon { min-width: 48px; width: 48px; height: 48px; font-size: 1.8rem; }
+        .card-content h2 { font-size: 1.25rem; }
+        .card-content p { font-size: 0.95rem; }
+        .site-footer { padding: 32px 20px 24px; margin-top: 40px; font-size: 0.85rem; }
+        .footer-content { flex-direction: column; gap: 20px; text-align: center; }
+        .footer-copyright { text-align: center; }
+    }
+    
+    /* Подвал */
+    .site-footer {
+        background: #f1f5f9;
+        border-radius: 20px;
+        margin-top: 60px;
+        padding: 40px 40px 30px;
+        border-top: 1px solid #e2e8f0;
+    }
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+    .footer-logo {
+        font-weight: 700;
+        font-size: 1.2rem;
+        color: #0f172a;
+        letter-spacing: -0.2px;
+    }
+    .footer-links {
+        display: flex;
+        gap: 28px;
+        flex-wrap: wrap;
+    }
+    .footer-links a {
+        color: #3b82f6;
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: opacity 0.2s;
+    }
+    .footer-links a:hover {
+        text-decoration: underline;
+        opacity: 0.8;
+    }
+    .footer-copyright {
+        font-size: 0.8rem;
+        color: #5b6e8c;
+        text-align: left;
+        border-top: 1px solid #e2e8f0;
+        padding-top: 20px;
+        margin-top: 8px;
+    }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <!-- Hero-секция -->
+    <div class="hero-section">
+        <h1>Как отправить сумку или багаж<br>в другой город без переплат за перевес</h1>
+        <p class="hero-subtitle">Избегаем доплат в аэропорту — передаём вещи транспортной службе заранее</p>
+    </div>
+
+    <!-- Изображение -->
+    <div style="text-align: center; margin-bottom: 30px;">
+    <!-- Вводный блок -->
+    <div class="intro-expert-block">
+        <p>Избежать высоких доплат за лишние килограммы в аэропорту можно, если передать вещи транспортной службе заранее. Это позволяет не ограничивать себя лимитами авиакомпаний и путешествовать налегке. Рассказываем, как организовать процесс выгодно и безопасно.</p>
+        <p>Многие путешественники сталкиваются с жесткими правилами авиаперевозчиков. Стоимость одного килограмма сверх нормы часто превышает цену самого билета. Поэтому вопрос о том, как отправить багаж в другой город недорого, становится ключевым при переезде или длительной поездке.</p>
+    </div>
+
+    <!-- Раздел: Способы экономии -->
+    <div class="category-divider">
+        <span>💰</span>
+        <h2>Способы экономии на перевозке личных вещей</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Логистические сервисы вместо аэропорта</h2>
+        <p>Использование логистических сервисов позволяет заранее рассчитать бюджет. В отличие от аэропортов, где тарифы фиксированы и высоки, службы доставки предлагают гибкую сетку цен. Стоимость перевозки в таких случаях зависит от веса, габаритов и выбранного тарифа. Существует несколько проверенных методов, как отправить сумку с вещами в другой город. Можно воспользоваться услугами почты, курьерских служб или специализированных логистических платформ. Каждый вариант имеет свои особенности, связанные со сроками и уровнем сервиса.</p>
+        <p>Почтовые отправления подходят для небольших посылок весом до 20–30 кг. Однако сроки часто бывают длительными, а требования к упаковке — специфическими. Курьерские службы работают быстрее. Но их услуги в типовых случаях стоят дороже.</p>
+    </div>
+
+    <!-- Раздел: Специализированная доставка -->
+    <div class="category-divider">
+        <span>🚚</span>
+        <h2>Специализированная доставка багажа</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Платформы и попутчики</h2>
+        <p>Специализированная доставка багажа через логистические сервисы объединяет скорость и доступность. Платформы доставки Trely позволяют передать чемоданы от двери до двери или как договоритесь с исполнителем. Это избавляет от необходимости самостоятельно везти груз в пункты приема и стоять в очередях. Такая отправка вещей через попутчиков, которые уже летят в ваш город освобождает руки в пути. Она гарантирует сохранность имущества благодаря проверенным исполнителям и системе отслеживания.</p>
+    </div>
+
+    <!-- Раздел: Подготовка вещей -->
+    <div class="category-divider">
+        <span>📦</span>
+        <h2>Как правильно подготовить вещи к транспортировке</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Вес, габариты и объёмный вес</h2>
+        <p>Вес и габариты напрямую влияют на итоговый чек. Используйте коробки из плотного гофрокартона вместо мягких сумок, если перевозчик это допускает. Пустоты внутри стоит заполнить легким материалом. Это предотвратит перемещение предметов и повреждение упаковки. Принято учитывать не только физический, но и объемный вес. Если сумка занимает много пространства при малом весе, цена может возрасти. Плотная укладка помогает минимизировать объем. Это напрямую снижает затраты на пересылку.</p>
+        <p>Для обеспечения безопасности груза следуйте простым рекомендациям: оберните хрупкие предметы в пузырьковую пленку; используйте широкий скотч для усиления швов коробки; снимите со старых чемоданов все старые бирки и наклейки; размещайте тяжелые предметы на дне упаковки.</p>
+    </div>
+
+    <!-- Раздел: Скрытые расходы -->
+    <div class="category-divider">
+        <span>⚠️</span>
+        <h2>Учет скрытых расходов при выборе сервиса</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Страховка, уведомления и удалённость</h2>
+        <p>При расчете стоимости важно обращать внимание на дополнительные услуги. Некоторые компании включают страховку и уведомления в базовый тариф. Другие выставляют за это отдельные счета. Предварительное изучение условий помогает избежать неприятных сюрпризов. Цена часто зависит от удаленности населенного пункта. Доставка в крупные города обходится дешевле, чем в отдаленные регионы. Практика показывает, что заказ услуги через агрегатор позволяет сравнить предложения разных перевозчиков и выбрать наиболее выгодное.</p>
+    </div>
+
+    <!-- Раздел: Преимущества дистанционной отправки -->
+    <div class="category-divider">
+        <span>✅</span>
+        <h2>Преимущества дистанционной отправки перед перевозкой</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Лояльные условия и трекинг</h2>
+        <p>Транспортные компании часто предоставляют более лояльные условия по габаритам. Вы можете отправить лыжи, сноуборды или детские коляски без оплаты специальных тарифов для негабарита. Это значительно упрощает планирование отпуска или переезда. Логистические сервисы обеспечивают прозрачность процесса. Клиент получает трек-номер для контроля местонахождения груза в реальном времени. Это снимает тревогу о возможной потере вещей, которая иногда случается в аэропортах при пересадках.</p>
+    </div>
+
+    <!-- Раздел: Алгоритм действий -->
+    <div class="category-divider">
+        <span>📋</span>
+        <h2>Алгоритм действий для успешной отправки</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Пошаговая инструкция</h2>
+        <p>Для минимизации рисков и затрат рекомендуется придерживаться определенной последовательности действий. Это поможет сэкономить время на этапе оформления документов и передачи вещей курьеру. Проведите ревизию вещей и уберите все лишнее. Взвесьте подготовленный багаж на точных весах. Измерьте длину, ширину и высоту упаковки. Выберите подходящий тариф на сайте сервиса. Заполните данные отправителя и получателя. Распечатайте накладную и прикрепите ее к грузу.</p>
+    </div>
+
+    <!-- Раздел: Безопасность -->
+    <div class="category-divider">
+        <span>🛡️</span>
+        <h2>Проверка безопасности и ответственности</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Репутация и договор оферты</h2>
+        <p>Важно выбирать сервисы с подтвержденной репутацией. В технической документации надежных компаний всегда прописаны условия материальной ответственности. Это защищает интересы клиента в случае задержки или повреждения имущества. Большинство современных платформ работают по договору оферты. Это упрощает взаимодействие и делает его юридически значимым. Перед оформлением заказа стоит уточнить список предметов, запрещенных к пересылке. К ним обычно относятся легковоспламеняющиеся жидкости и аккумуляторы.</p>
+    </div>
+
+    <!-- Раздел: Планирование сроков -->
+    <div class="category-divider">
+        <span>📅</span>
+        <h2>Эффективное планирование сроков</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Когда отправлять, чтобы успеть</h2>
+        <p>Своевременная отправка избавляет от спешки. Обычно доставка багажа между городами занимает от двух до семи рабочих дней. Рекомендуется планировать передачу вещей так, чтобы они прибыли в пункт назначения одновременно с вами. Многие сервисы предлагают услугу бесплатного хранения на складе в течение нескольких суток. Это удобно, если дата вашего приезда еще не определена точно. Вы сможете забрать вещи в удобное время или заказать доставку курьером по конкретному адресу.</p>
+        <p>Правильный подход к логистике превращает поездку в комфортное путешествие. Используйте возможности современных сервисов, чтобы не переплачивать за лишний вес в аэропорту. Узнайте больше о наших услугах и рассчитайте стоимость доставки на сайте.</p>
+    </div>
+
+    <!-- Блок: Ключевые критерии -->
+    <div style="margin-top: 50px;">
+        <div class="category-divider" style="margin-bottom: 30px;">
+            <span>📌</span>
+            <h2>Как отправить багаж без переплат: чек-лист</h2>
+        </div>
+
+        <div class="criteria-card card-blue">
+            <div class="card-icon">⚖️</div>
+            <div class="card-content">
+                <h2>Проверьте вес и габариты дома</h2>
+                <p>Взвесьте подготовленный багаж на точных весах. Измерьте длину, ширину и высоту упаковки. Помните про объёмный вес: если сумка занимает много пространства при малом весе, цена может возрасти. Плотная укладка помогает минимизировать объём и снизить затраты.</p>
+            </div>
+        </div>
+
+        <div class="criteria-card card-red">
+            <div class="card-icon">📦</div>
+            <div class="card-content">
+                <h2>Правильно упакуйте вещи</h2>
+                <p>Используйте коробки из плотного гофрокартона вместо мягких сумок. Пустоты заполните легким материалом. Хрупкие предметы оберните в пузырьковую пленку. Используйте широкий скотч для усиления швов. Снимите старые бирки и наклейки с чемоданов.</p>
+            </div>
+        </div>
+
+        <div class="criteria-card card-green">
+            <div class="card-icon">🔄</div>
+            <div class="card-content">
+                <h2>Сравните тарифы разных сервисов</h2>
+                <p>Заказ услуги через агрегатор позволяет сравнить предложения разных перевозчиков и выбрать наиболее выгодное. Обращайте внимание на скрытые расходы: страховку, уведомления, доставку до двери. Иногда базовый тариф оказывается дешевле, но с допуслугами — дороже.</p>
+            </div>
+        </div>
+
+        <div class="criteria-card card-orange">
+            <div class="card-icon">✈️</div>
+            <div class="card-content">
+                <h2>Отправьте багаж заранее</h2>
+                <p>Обычно доставка багажа между городами занимает от двух до семи рабочих дней. Планируйте передачу вещей так, чтобы они прибыли в пункт назначения одновременно с вами. Многие сервисы предлагают бесплатное хранение на складе несколько суток.</p>
+            </div>
+        </div>
+
+        <div class="criteria-card card-purple">
+            <div class="card-icon">🛡️</div>
+            <div class="card-content">
+                <h2>Выбирайте проверенные сервисы</h2>
+                <p>В технической документации надежных компаний всегда прописаны условия материальной ответственности. Большинство современных платформ работают по договору оферты — это делает взаимодействие юридически значимым. Проверяйте репутацию и отзывы.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">Багаж без переплат | Гайд 2026</div>
+            <div class="footer-links">
+                <a href="#">Способы отправки</a>
+                <a href="#">Подготовка багажа</a>
+                <a href="#">Советы</a>
+                <a href="#">Контакты</a>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            © 2026 Как отправить сумку или багаж в другой город без переплат за перевес. Полный гид.
+        </div>
+    </footer>
+
+</div>
+</body>
+</html>
